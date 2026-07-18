@@ -1,0 +1,52 @@
+ *{
+    margin: 0;
+    padding: 0;
+ }
+ 
+
+ body{
+    background-color: #0B1630;
+}
+
+table {
+    margin-left: 47px;
+    border: none;
+}
+
+.hello{
+    border: none;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    color: white;
+}
+
+
+td {
+    width: 80px;
+    height: 80px;
+}
+
+span {
+    position: relative;
+    left: 10px;
+}
+
+.B-container {
+    position: relative;
+    left: 30px;
+}
+
+
+
+
+.m-container {
+  position: relative;
+  left: 180px;
+}
+
+
+
